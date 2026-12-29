@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "emcapk-frontend",
+    "slug": "emcapk-frontend",
+    "scheme": "emcapk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.zain_ali8522.emcapkfrontend",
+      "usesCleartextTraffic": true
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "bd085ff1-7228-44ab-b1f1-de792bed4663"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/bd085ff1-7228-44ab-b1f1-de792bed4663"
+    }
+  }
+}
